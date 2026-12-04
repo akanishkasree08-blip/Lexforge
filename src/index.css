@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-[#f7f8fa] text-ink-900 antialiased font-sans;
+}
+
+::selection {
+  @apply bg-gold-200/70 text-navy-950;
+}
+
+.font-display {
+  @apply font-serif tracking-tight;
+}
+
+.card {
+  @apply bg-white rounded-2xl border border-slate-200/80 shadow-[0_1px_2px_rgba(16,24,40,0.04),0_8px_24px_-12px_rgba(16,24,40,0.12)];
+}
+
+.statute-quote {
+  @apply font-mono text-[12.5px] leading-relaxed text-slate-700 bg-navy-50/60 border border-navy-100 rounded-lg p-3;
+}
